@@ -1,0 +1,309 @@
+a {
+    color: #f1592a;
+}
+
+.accent-color {
+	color: #f1592a;
+}
+
+.accent-color-bg {
+	background-color: #f1592a;
+}
+
+.top-bar a:hover {
+	color: #f1592a;
+}
+
+.section-overlay {
+	background-color: #00235d;
+}
+
+.top-bar.color-bar {
+	background-color: #f1592a;
+}
+
+.service-box .read-more {
+	color: #f1592a;
+}
+
+a.main-button, input[type="submit"] {
+	background-color: #f1592a;
+}
+
+.navbar-default .navbar-nav > li:hover > a,
+.navbar-default .navbar-nav > li > a.active {
+	color: #f1592a;
+}
+
+.dropdown > li:hover > a, .sup-dropdown li:hover > a {
+	color: #f1592a;
+}
+
+.navbar-default .navbar-nav > li > a:after {
+	background-color: #f1592a;
+}
+
+.navbar-default .navbar-nav > li > a.active, .navbar-default .navbar-nav > li:hover > a {
+	border-color: #f1592a;
+}
+
+.dropdown  li a.active, .sup-dropdown li a.active {
+	color: #f1592a;
+}
+
+ul.breadcrumbs li a:hover {
+    color: #f1592a;
+}
+
+.full-width-recent-projects .portfolio-item:hover .portfolio-thumb .thumb-overlay {
+	background-color: #f1592a;
+}
+
+.tp-caption.color-bg {
+	background-color: #f1592a;
+}
+
+.team-member .member-socail a.mail:hover i {
+	background-color: #f1592a;
+}
+
+.post-share a.mail:hover {
+	background-color: #f1592a;
+}
+
+.progress .progress-bar.progress-bar-primary {
+	background-color: #f1592a;
+}
+
+.latest-posts-classic .left-meta-post .post-type i {
+	background-color: #f1592a;
+}
+
+.latest-posts-classic .post-title a:hover {
+	color: #f1592a;
+}
+
+.latest-posts-classic .read-more {
+	color: #f1592a;
+}
+
+.panel-title a {
+	color: #f1592a;
+}
+
+.panel-title a:hover {
+	color: #f1592a;
+}
+
+.milestone-block .milestone-icon {
+	background-color: #f1592a;
+}
+
+.milestone-block .milestone-icon:after {
+	background-color: #f1592a;
+}
+
+.milestone-block .milestone-number {
+	color: #f1592a;
+}
+
+.pricing-tables .pricing-table.highlight-plan .plan-name h3 {
+	color: #f1592a;
+}
+
+.btn-system {
+	background-color: #f1592a;
+}
+
+.btn-system.border-btn {
+	border-color: #f1592a;
+	color: #f1592a;
+}
+
+.btn-system.border-btn:hover {
+	background-color: #f1592a;
+}
+
+.btn-system.border-btn.btn-wite:hover {
+	color: #f1592a;
+}
+
+.btn-system.btn-wite{
+	color: #f1592a;
+}
+
+ul.icons-list li i {
+	color: #f1592a;
+}
+
+.nav-tabs > li > a:hover, .nav-tabs > li > a:focus {
+	background-color: #f1592a;
+}
+
+.nav-tabs > li.active > a, .nav-tabs > li.active > a:hover {
+	color: #f1592a;
+}
+
+.icon-small {
+	text-shadow: 0 0 0 #f1592a;
+}
+
+.icon-small:hover, .service-box:hover .icon-small {
+	color: #f1592a;
+}
+.icon-medium {
+	text-shadow: 0 0 0 #f1592a;
+}
+
+.icon-medium:hover, .service-box:hover .icon-medium {
+	color: #f1592a;
+}
+
+.icon-large {
+	text-shadow: 0 0 0 #f1592a;
+}
+
+.icon-large:hover, .service-box:hover .icon-large {
+	color: #f1592a;
+}
+
+.icon-effect-1 {
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.icon-effect-1:after {
+	background-color: #f1592a;
+}
+
+.icon-effect-1:hover, .service-box:hover .icon-effect-1 {
+	color: #f1592a;
+}
+
+.icon-effect-2 {
+	color: #f1592a;
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.icon-effect-2:after {
+	background-color: #f1592a;
+}
+
+.icon-effect-3 {
+	color: #f1592a;
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.icon-effect-4 {
+	color: #f1592a;
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.icon-effect-5 {
+	color: #f1592a;
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.icon-effect-6 {
+	color: #f1592a;
+	box-shadow: 0 0 0 3px #f1592a;
+	-o-box-shadow: 0 0 0 3px #f1592a;
+	-moz-box-shadow: 0 0 0 3px #f1592a;
+  	-webkit-box-shadow: 0 0 0 3px #f1592a;
+}
+
+.team-member .member-photo .member-name span {
+	background-color: #f1592a;
+}
+
+.classic-title span {
+	border-bottom-color: #f1592a;
+}
+
+.portfolio-filter li a:hover {
+	color: #f1592a;
+}
+
+.portfolio-filter li a.selected {
+	border-color: #f1592a;
+	background-color: #f1592a;
+}
+
+.portfolio-item:hover .portfolio-details h4 {
+	color: #f1592a;
+}
+
+.project-content h4 span {
+	border-bottom-color: #f1592a;
+}
+
+.recent-projects h4.title span {
+	border-bottom-color: #f1592a;
+}
+
+ul.post-meta li a:hover {
+	color: #f1592a;
+}
+
+#pagination span.current {
+	border-color: #f1592a;
+	background-color: #f1592a;
+}
+
+#pagination a:hover {
+	color: #f1592a;
+}
+
+.post-tags-list a:hover {
+	background-color: #f1592a;
+}
+
+.post-share a.mail {
+	background-color: #f1592a;
+}
+
+.sidebar a:hover {
+	color: #f1592a;
+}
+
+.widget-search .search-btn {
+	background-color: #f1592a;
+}
+
+.sidebar .tagcloud a:hover {
+    background-color: #f1592a;
+}
+
+.back-to-top:hover i {
+    background-color: #f1592a;
+}
+
+.touch-slider .owl-controls.clickable .owl-buttons div:hover {
+	background-color: #f1592a;
+}
+
+.touch-carousel .owl-controls.clickable .owl-buttons div:hover {
+	background-color: #f1592a;
+}
+
+.testimonials-carousel .owl-controls.clickable .owl-buttons div {
+	background-color: #f1592a;
+}
+
+.testimonials-carousel .owl-controls.clickable .owl-buttons div:hover i {
+	color: #f1592a;
+}
